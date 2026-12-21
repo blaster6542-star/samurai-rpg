@@ -1,0 +1,78 @@
+{
+  "school": "spell_power:physical_melee",
+  "range": 0,
+  "tier": 8,
+  "type": "PASSIVE",
+  "passive": {
+    "triggers": [
+      {
+        "type": "MELEE_IMPACT",
+        "equipment_condition": "MAINHAND",
+        "chance": 0.3,
+        "chance_batching": true,
+        "cap_per_tick": 1,
+        "melee": {
+          "is_offhand": false
+        },
+        "damage": {
+          "amount_min": 0.0001
+        }
+      },
+      {
+        "type": "SPELL_IMPACT_SPECIFIC",
+        "equipment_condition": "MAINHAND",
+        "chance": 0.3,
+        "chance_batching": true,
+        "cap_per_tick": 1,
+        "spell": {
+          "archetype": "MELEE",
+          "type": "ACTIVE"
+        },
+        "impact": {
+          "impact_type": "DAMAGE"
+        }
+      }
+    ]
+  },
+  "target": {
+    "type": "FROM_TRIGGER"
+  },
+  "impacts": [
+    {
+      "action": {
+        "type": "STATUS_EFFECT",
+        "status_effect": {
+          "effect_id": "samurai_rpg:ignite",
+          "duration": 5,
+          "show_particles": false
+        }
+      },
+      "visuals": {
+        "particles": [
+          {
+            "id": "spell_engine:magic_spark",
+            "appearance": {
+              "color": 4105199359,
+              "motion": "DECELERATE"
+            },
+            "batch": {
+              "count": 12,
+              "shape": "SPHERE",
+              "anchor": "ENTITY",
+              "min_speed": 0.12,
+              "max_speed": 0.2
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "cost": {
+    "batching": false,
+    "cooldown": {
+      "duration": 12,
+      "haste_affected": false,
+      "hosting_item": false
+    }
+  }
+}

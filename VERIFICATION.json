@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "version": "1.0.7",
+  "license": "GPL-3.0-only",
+  "scope": "Source coverage; actual recompilation of all three ports; comparison of all classes/resources. One Fabric anonymous constructor differs only in parameter/debug names, proven by constant-pool normalization; all instructions are unchanged. Corrected binaries retain every original class byte. No new game/server session was launched.",
+  "build_environment": "Windows, local pinned dependencies/caches. NeoForge/Fabric JDK21; Forge Java17 toolchain. Fresh remote dependency downloads and other OSes not tested.",
+  "modules": {
+    "neoforge-1.21.1": {
+      "build": "PASS",
+      "java_source_files": 81,
+      "identical_gameplay_classes": 135,
+      "changed_gameplay_classes": [],
+      "recompiled_byte_identical_classes": 135,
+      "recompiled_parameter_name_only_differences": [],
+      "changed_original_entries": [
+        "META-INF/neoforge.mods.toml"
+      ],
+      "added_legal_entries": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "original_sha256": "1b9c0a96879b9c0e98a88d4129dfb0064545bab2d843d43b9ce4815cb78f4f01",
+      "gpl_binary_sha256": "652095e231eb21f305ffe7410927d726d9b18d66194e8c417f57ba9bdff2ecf6",
+      "gpl_binary": "samurai-rpg-1.0.7.jar"
+    },
+    "fabric-1.21.1": {
+      "build": "PASS",
+      "java_source_files": 88,
+      "identical_gameplay_classes": 139,
+      "changed_gameplay_classes": [],
+      "recompiled_byte_identical_classes": 138,
+      "recompiled_parameter_name_only_differences": [
+        "server/samurai/CombatData$1.class"
+      ],
+      "changed_original_entries": [
+        "fabric.mod.json"
+      ],
+      "added_legal_entries": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "original_sha256": "14668f29e6015a628340f515ae8cd8f1147afa46e1316fff4ff5e3d81fc9003b",
+      "gpl_binary_sha256": "7a83c432805fbf3dd7683eeeb72024b64cf834762cfbbe694e38ba9d6f632f2e",
+      "gpl_binary": "samurai-rpg-1.0.7-fabric-1.21.1.jar"
+    },
+    "forge-1.20.1": {
+      "build": "PASS",
+      "java_source_files": 91,
+      "identical_gameplay_classes": 150,
+      "changed_gameplay_classes": [],
+      "recompiled_byte_identical_classes": 150,
+      "recompiled_parameter_name_only_differences": [],
+      "changed_original_entries": [
+        "META-INF/mods.toml"
+      ],
+      "added_legal_entries": [
+        "META-INF/LICENSE",
+        "META-INF/NOTICE"
+      ],
+      "original_sha256": "479dd04c5b732a41672a055cc82a3f2beecf0b3b0ece52f5a0d21c4505882265",
+      "gpl_binary_sha256": "a575c3dcf9d7644118b814e5d01bd1fb3c84276e31d9a73fc93eafdb7f8088bc",
+      "gpl_binary": "samurai-rpg-1.0.7-forge-1.20.1.jar"
+    }
+  },
+  "publication_contents": "Source, original Samurai resources, portable build files, GPL notices, wrapper tooling with retained license notices. No mod dependency JARs, Minecraft binaries, worlds, logs, observers, screenshots, or personal paths.",
+  "resolved_verification_issues": [
+    "Fabric initially lacked the offline Minecraft cache; seeded only the private verification cache.",
+    "Fabric ZIP filesystem writes were blocked in the sandbox; completed the offline build with the cache in the private workspace using an approved execution override.",
+    "Forge required an explicit installed Java17 toolchain path in this host's private verification invocation.",
+    "Forge MixinExtras required recursively extracting nested compile API JARs; fixed the portable dependency helper."
+  ],
+  "production_deployed": false,
+  "github_uploaded": false,
+  "total_identical_gameplay_classes": 424,
+  "total_original_java_source_files": 260
+}

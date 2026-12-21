@@ -1,0 +1,20 @@
+{
+  "samurai_rpg:tree_katana": {
+    "definition": "samurai_tree_katana",
+    "x": 0.0,
+    "y": 0.0,
+    "root": true
+  },
+  "samurai_rpg:tree_parry_break": {
+    "definition": "samurai_tree_parry_break",
+    "x": -37.0,
+    "y": -32.0,
+    "root": false
+  },
+  "samurai_rpg:tree_parry_calm": {
+    "definition": "samurai_tree_parry_calm",
+    "x": -37.0,
+    "y": 32.0,
+    "root": false
+  }
+}

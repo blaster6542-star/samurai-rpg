@@ -1,0 +1,48 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "server.samurai.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "BasicAttackMixin",
+    "BushidoAttackMixin",
+    "TreeEffectAccessor",
+    "TreeEffectsMixin",
+    "TreeCastMixin",
+    "SpellCooldownAccessor",
+    "TreeArmorMixin",
+    "TreeRewardMixin",
+    "TreeDescriptionMixin",
+    "TreeAttributeAccessor",
+    "TreeConditionalAccessor",
+    "SharedSkillCategoryMixin",
+    "SharedSkillFallbackMixin",
+    "VanillaAttackMixin",
+    "OptionalSetAttributesMixin",
+    "LegacySaveMixin",
+    "LegacyNbtMixin",
+    "AttributeRevisionMixin",
+    "DamageObservationMixin",
+    "PlayerDamageObservationMixin",
+    "DamageCommitMixin",
+    "VanillaReachMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "ParryHeldItemMixin",
+    "SkillHeldItemMixin",
+    "FocusRendererMixin",
+    "FocusAnimationApplierMixin",
+    "SamuraiTargetPreviewMixin",
+    "ArmorSetTooltipMixin",
+    "BushidoTrailViewMixin",
+    "BushidoHitboxMixin",
+    "TreeConnectionVisualMixin",
+    "NotoLoopPitchMixin",
+    "TreeReachMixin"
+  ],
+  "plugin": "server.samurai.mixin.SamuraiMixinPlugin",
+  "refmap": "samurai.refmap.json"
+}

@@ -1,0 +1,22 @@
+{
+  "normal": {
+    "unidirectional": [
+      [
+        "samurai_rpg:tree_katana",
+        "samurai_rpg:tree_parry_break"
+      ],
+      [
+        "samurai_rpg:tree_katana",
+        "samurai_rpg:tree_parry_calm"
+      ]
+    ]
+  },
+  "exclusive": {
+    "bidirectional": [
+      [
+        "samurai_rpg:tree_parry_break",
+        "samurai_rpg:tree_parry_calm"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "nbt": "{spell_engine:{item_model:\"samurai_rpg:item/spell_book/samurai\"}}",
+      "item": "spell_engine:spell_book"
+    },
+    "title": {
+      "translate": "samurai.book"
+    },
+    "description": {
+      "translate": "samurai.book.desc"
+    },
+    "background": "minecraft:textures/block/blackstone.png",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "crafted": {
+      "trigger": "spell_engine:spell_book_creation",
+      "conditions": {
+        "spell_pool": "samurai_rpg:spell_book/samurai"
+      }
+    },
+    "obtained": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spell_engine:spell_book"
+            ],
+            "nbt": "{spell_engine:{item_model:\"samurai_rpg:item/spell_book/samurai\"}}"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "crafted",
+      "obtained"
+    ]
+  ]
+}

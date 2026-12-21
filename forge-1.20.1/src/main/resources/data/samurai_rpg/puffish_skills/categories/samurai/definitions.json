@@ -1,0 +1,92 @@
+{
+  "issen": {
+    "title": {
+      "translate": "samurai.skill.issen"
+    },
+    "description": {
+      "translate": "samurai.skill.issen.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/spell/issen.png"
+      }
+    },
+    "rewards": []
+  },
+  "noto": {
+    "title": {
+      "translate": "samurai.skill.noto"
+    },
+    "description": {
+      "translate": "samurai.skill.noto.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/spell/noto.png"
+      }
+    },
+    "rewards": []
+  },
+  "tenko": {
+    "title": {
+      "translate": "samurai.skill.tenko"
+    },
+    "description": {
+      "translate": "samurai.skill.tenko.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/spell/tenko.png"
+      }
+    },
+    "rewards": []
+  },
+  "shinto_mekkyaku": {
+    "title": {
+      "translate": "samurai.skill.shinto_mekkyaku"
+    },
+    "description": {
+      "translate": "samurai.skill.shinto_mekkyaku.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/spell/shinto_mekkyaku.png"
+      }
+    },
+    "rewards": []
+  },
+  "bushido": {
+    "title": {
+      "translate": "samurai.skill.bushido"
+    },
+    "description": {
+      "translate": "samurai.skill.bushido.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/spell/bushido.png"
+      }
+    },
+    "rewards": []
+  },
+  "full_moon": {
+    "title": {
+      "translate": "samurai.skill.full_moon"
+    },
+    "description": {
+      "translate": "samurai.skill.full_moon.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/spell/full_moon.png"
+      }
+    },
+    "rewards": []
+  }
+}

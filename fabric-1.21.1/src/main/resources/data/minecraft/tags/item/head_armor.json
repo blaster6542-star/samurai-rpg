@@ -1,0 +1,15 @@
+{
+  "values": [
+    "samurai_rpg:samurai_helmet",
+    "samurai_rpg:master_samurai_helmet",
+    "samurai_rpg:netherite_samurai_helmet",
+    {
+      "id": "samurai_rpg:crimson_moon_helmet",
+      "required": false
+    },
+    {
+      "id": "samurai_rpg:black_oni_helmet",
+      "required": false
+    }
+  ]
+}

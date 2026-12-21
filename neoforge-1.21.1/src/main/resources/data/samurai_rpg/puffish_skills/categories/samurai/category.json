@@ -1,0 +1,19 @@
+{
+  "title": {
+    "translate": "samurai.tree"
+  },
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "samurai_rpg:diamond_katana"
+    }
+  },
+  "unlocked_by_default": false,
+  "spent_points_limit": 6,
+  "background": {
+    "texture": "skill_tree_rpgs:textures/gui/background_6_b.png",
+    "width": 768,
+    "height": 463,
+    "position": "fill"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "samurai_rpg:dawn_katana",
+      "required": false
+    },
+    {
+      "id": "samurai_rpg:oni_katana",
+      "required": false
+    },
+    {
+      "id": "samurai_rpg:sakura_katana",
+      "required": false
+    }
+  ]
+}

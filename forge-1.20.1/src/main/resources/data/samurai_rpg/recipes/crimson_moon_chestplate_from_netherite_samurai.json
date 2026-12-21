@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "armory_rpgs:epic_armor_upgrade"
+  },
+  "base": {
+    "item": "samurai_rpg:netherite_samurai_chestplate"
+  },
+  "addition": {
+    "item": "armory_rpgs:champion_upgrade_crystal"
+  },
+  "result": {
+    "count": 1,
+    "item": "samurai_rpg:crimson_moon_chestplate"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "armory_rpgs"
+    }
+  ]
+}

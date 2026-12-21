@@ -1,0 +1,9 @@
+{
+  "school": "spell_power:physical_melee",
+  "range": 0,
+  "tier": 0,
+  "type": "PASSIVE",
+  "passive": {
+    "triggers": []
+  }
+}

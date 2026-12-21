@@ -1,0 +1,35 @@
+{
+  "name": "black_oni",
+  "items": "#samurai_rpg:armor_set/black_oni",
+  "bonuses": [
+    {
+      "required_piece_count": 2,
+      "attributes": {
+        "modifiers": [
+          {
+            "type": "minecraft:generic.attack_speed",
+            "amount": 0.025,
+            "operation": "add_multiplied_base",
+            "id": "samurai_rpg:black_oni_set",
+            "slot": "armor"
+          },
+          {
+            "type": "minecraft:generic.movement_speed",
+            "amount": 0.025,
+            "operation": "add_multiplied_base",
+            "id": "samurai_rpg:black_oni_set",
+            "slot": "armor"
+          }
+        ]
+      }
+    },
+    {
+      "required_piece_count": 4,
+      "spells": {
+        "spell_ids": [
+          "samurai_rpg:black_oni_set_bonus"
+        ]
+      }
+    }
+  ]
+}

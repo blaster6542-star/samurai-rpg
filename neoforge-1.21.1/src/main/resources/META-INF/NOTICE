@@ -1,0 +1,20 @@
+Samurai RPG Class
+Copyright (C) 2026 ChocopieK
+
+Samurai's original source code and original resources in this repository are
+licensed under the GNU General Public License, version 3 only (GPL-3.0-only).
+See LICENSE. This includes the source for the NeoForge, Fabric, and Forge ports.
+
+This source publication supplies the preferred editable source and build scripts
+for the 1.0.7 release line. Existing 1.0.7 binaries carried an All Rights Reserved
+metadata label; this publication expressly grants GPLv3 rights to the included
+Samurai material. Earlier MIT grants, where validly made, are not revoked.
+
+External dependencies retain their own copyrights and licenses. No ownership of
+Minecraft, its loaders, or third-party mods is claimed. Dependency binaries are
+not included in this source distribution. Runtime identifier references do not
+transfer ownership of the referenced resources.
+
+The Gradle wrapper scripts and wrapper JARs are third-party build infrastructure,
+not Samurai code. Their original notices are preserved; see
+LICENSES/Gradle-LICENSE and LICENSES/Gradle-NOTICE.

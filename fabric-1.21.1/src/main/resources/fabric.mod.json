@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "samurai_rpg",
+  "version": "1.0.7",
+  "name": "Samurai RPG Class",
+  "description": "A katana class for RPG Series with parrying, six skills, tiered equipment and optional skill tree integration.",
+  "license": "GPL-3.0-only",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["server.samurai.Samurai"],
+    "client": ["server.samurai.client.SamuraiClient"]
+  },
+  "mixins": ["samurai.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric-api": ">=0.116.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "spell_engine": ">=1.10.0 <1.11.0",
+    "spell_power": ">=1.6.0",
+    "playeranimator": ">=1.9.0",
+    "armor_model_api": ">=1.0.0 <1.2"
+  },
+  "suggests": {
+    "bettercombat": ">=2.3.0 <2.5.0",
+    "critical_strike": ">=1.0.0 <1.1",
+    "puffish_skills": ">=0.17.0 <0.20.0",
+    "skill_tree_rpgs": ">=1.6.0 <1.7.0"
+  }
+}

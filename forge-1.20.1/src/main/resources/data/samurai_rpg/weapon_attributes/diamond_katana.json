@@ -1,0 +1,6 @@
+{
+  "parent": "samurai_rpg:katana_base",
+  "attributes": {
+    "attack_range": 3.0
+  }
+}

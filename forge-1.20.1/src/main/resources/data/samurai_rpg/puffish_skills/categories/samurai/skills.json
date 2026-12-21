@@ -1,0 +1,38 @@
+{
+  "issen": {
+    "definition": "issen",
+    "x": -45,
+    "y": 55,
+    "root": true
+  },
+  "noto": {
+    "definition": "noto",
+    "x": 45,
+    "y": 55,
+    "root": true
+  },
+  "tenko": {
+    "definition": "tenko",
+    "x": -45,
+    "y": 0,
+    "root": false
+  },
+  "shinto_mekkyaku": {
+    "definition": "shinto_mekkyaku",
+    "x": 45,
+    "y": 0,
+    "root": false
+  },
+  "bushido": {
+    "definition": "bushido",
+    "x": -45,
+    "y": -55,
+    "root": false
+  },
+  "full_moon": {
+    "definition": "full_moon",
+    "x": 45,
+    "y": -55,
+    "root": false
+  }
+}

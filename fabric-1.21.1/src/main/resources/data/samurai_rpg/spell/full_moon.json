@@ -1,0 +1,80 @@
+{
+  "school": "spell_power:physical_melee",
+  "range": 0,
+  "tier": 4,
+  "group": "samurai_discipline",
+  "active": {
+    "cast": {
+      "duration": 2,
+      "haste_affected": false,
+      "animation_pitch": false,
+      "animation": {
+        "id": "samurai_rpg:full_moon_prepare",
+        "speed": 3.25
+      },
+      "start_sound": {
+        "id": "minecraft:item.armor.equip_chain",
+        "volume": 0.18,
+        "pitch": 1.25
+      },
+      "particles": [
+        {
+          "id": "spell_engine:magic_spark",
+          "appearance": {
+            "color": 2737062604,
+            "motion": "ASCEND",
+            "scale": 0.55
+          },
+          "batch": {
+            "count": 0.4,
+            "shape": "PIPE",
+            "anchor": "ENTITY",
+            "vertical_origin": 0.1,
+            "min_speed": 0.01,
+            "max_speed": 0.03,
+            "width_factor": 1.1
+          }
+        }
+      ]
+    }
+  },
+  "target": {
+    "type": "NONE"
+  },
+  "deliver": {
+    "type": "CUSTOM",
+    "custom": {
+      "handler": "samurai_rpg:full_moon"
+    }
+  },
+  "impacts": [
+    {
+      "action": {
+        "type": "DAMAGE",
+        "damage": {
+          "spell_power_coefficient": 3.5
+        }
+      }
+    }
+  ],
+  "cost": {
+    "cooldown": {
+      "duration": 25,
+      "haste_affected": false,
+      "hosting_item": false
+    },
+    "exhaust": 0.1,
+    "durability": 0
+  },
+  "release": {
+    "animation": {
+      "id": "samurai_rpg:full_moon_release",
+      "speed": 3.25
+    }
+  },
+  "learn": {
+    "level_cost_per_tier": 3,
+    "level_requirement_per_tier": 10
+  },
+  "secondary_archetype": "ANY"
+}

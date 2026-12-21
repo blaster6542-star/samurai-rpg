@@ -1,0 +1,125 @@
+{
+  "school": "spell_power:physical_melee",
+  "range": 0,
+  "tier": 8,
+  "type": "PASSIVE",
+  "passive": {
+    "triggers": [
+      {
+        "type": "MELEE_IMPACT",
+        "equipment_condition": "MAINHAND",
+        "chance": 0.3,
+        "chance_batching": true,
+        "cap_per_tick": 1,
+        "target_override": "CASTER",
+        "melee": {
+          "is_offhand": false
+        },
+        "damage": {
+          "amount_min": 0.0001
+        }
+      },
+      {
+        "type": "SPELL_IMPACT_SPECIFIC",
+        "equipment_condition": "MAINHAND",
+        "chance": 0.3,
+        "chance_batching": true,
+        "cap_per_tick": 1,
+        "target_override": "CASTER",
+        "spell": {
+          "archetype": "MELEE",
+          "type": "ACTIVE"
+        },
+        "impact": {
+          "impact_type": "DAMAGE"
+        }
+      }
+    ]
+  },
+  "target": {
+    "type": "FROM_TRIGGER"
+  },
+  "impacts": [
+    {
+      "action": {
+        "type": "STATUS_EFFECT",
+        "status_effect": {
+          "effect_id": "samurai_rpg:berserk",
+          "duration": 6,
+          "show_particles": false,
+          "amplifier": 1,
+          "amplifier_cap": 2,
+          "refresh_duration": false,
+          "apply_mode": "ADD"
+        }
+      },
+      "visuals": {
+        "particles": [
+          {
+            "id": "spell_engine:magic_spark",
+            "appearance": {
+              "color": 3039643903,
+              "motion": "DECELERATE"
+            },
+            "batch": {
+              "count": 12,
+              "shape": "SPHERE",
+              "anchor": "ENTITY",
+              "min_speed": 0.12,
+              "max_speed": 0.2
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "cost": {
+    "batching": false,
+    "cooldown": {
+      "duration": 16,
+      "haste_affected": false,
+      "hosting_item": false
+    }
+  },
+  "deliver": {
+    "type": "STASH_EFFECT",
+    "stash_effect": {
+      "id": "samurai_rpg:berserk",
+      "duration": 6,
+      "amplifier": 0,
+      "consume": 0,
+      "show_particles": false,
+      "triggers": [
+        {
+          "type": "MELEE_IMPACT",
+          "equipment_condition": "MAINHAND",
+          "chance": 1,
+          "chance_batching": true,
+          "cap_per_tick": 1,
+          "target_override": "CASTER",
+          "melee": {
+            "is_offhand": false
+          },
+          "damage": {
+            "amount_min": 0.0001
+          }
+        },
+        {
+          "type": "SPELL_IMPACT_SPECIFIC",
+          "equipment_condition": "MAINHAND",
+          "chance": 1,
+          "chance_batching": true,
+          "cap_per_tick": 1,
+          "target_override": "CASTER",
+          "spell": {
+            "archetype": "MELEE",
+            "type": "ACTIVE"
+          },
+          "impact": {
+            "impact_type": "DAMAGE"
+          }
+        }
+      ]
+    }
+  }
+}

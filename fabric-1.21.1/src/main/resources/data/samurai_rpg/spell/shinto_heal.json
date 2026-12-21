@@ -1,0 +1,19 @@
+{
+  "school": "spell_power:health",
+  "range": 0,
+  "tier": 0,
+  "type": "PASSIVE",
+  "passive": {
+    "triggers": []
+  },
+  "impacts": [
+    {
+      "action": {
+        "type": "HEAL",
+        "heal": {
+          "spell_power_coefficient": 0.06
+        }
+      }
+    }
+  ]
+}

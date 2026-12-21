@@ -1,0 +1,256 @@
+{
+  "class_after": "rogue_root",
+  "weapon_near": "weapon_arcane_root",
+  "class_spacing": 31,
+  "weapon_spacing": 34,
+  "class_layouts": [
+    {
+      "reference_radius": 96,
+      "offsets": {
+        "samurai_rpg:tree_root": [
+          0.0,
+          -0.0
+        ],
+        "samurai_rpg:tree_strength_1": [
+          96.0,
+          0.0
+        ],
+        "samurai_rpg:tree_strength_2": [
+          256.0,
+          0.0
+        ],
+        "samurai_rpg:tree_strength_3": [
+          416.0,
+          0.0
+        ],
+        "samurai_rpg:tree_heated_blade": [
+          62.030134,
+          -25.029514
+        ],
+        "samurai_rpg:tree_discipline": [
+          62.030134,
+          25.029514
+        ],
+        "samurai_rpg:tree_issen_mastery": [
+          122.383852,
+          -49.844689
+        ],
+        "samurai_rpg:tree_issen_chain": [
+          148.976726,
+          -74.312877
+        ],
+        "samurai_rpg:tree_issen_light": [
+          158.76729,
+          -25.092388
+        ],
+        "samurai_rpg:tree_noto_mastery": [
+          122.383852,
+          49.844689
+        ],
+        "samurai_rpg:tree_noto_focus": [
+          158.76729,
+          25.092388
+        ],
+        "samurai_rpg:tree_noto_still": [
+          148.976726,
+          74.312877
+        ],
+        "samurai_rpg:tree_tenko_mastery": [
+          252.417148,
+          -50.094823
+        ],
+        "samurai_rpg:tree_tenko_pierce": [
+          313.185881,
+          -74.986096
+        ],
+        "samurai_rpg:tree_tenko_agility": [
+          319.241031,
+          -25.117455
+        ],
+        "samurai_rpg:tree_shinto_mastery": [
+          252.417148,
+          50.094823
+        ],
+        "samurai_rpg:tree_shinto_wind": [
+          319.241031,
+          25.117455
+        ],
+        "samurai_rpg:tree_shinto_peace": [
+          313.185881,
+          74.986096
+        ],
+        "samurai_rpg:tree_retreat": [
+          223.013547,
+          -25.106911
+        ],
+        "samurai_rpg:tree_flow": [
+          223.013547,
+          25.106911
+        ],
+        "samurai_rpg:tree_bushido_mastery": [
+          413.53458,
+          -50.184776
+        ],
+        "samurai_rpg:tree_bushido_reckless": [
+          479.451776,
+          -25.124767
+        ],
+        "samurai_rpg:tree_bushido_presence": [
+          475.07224,
+          -75.183087
+        ],
+        "samurai_rpg:tree_moon_mastery": [
+          413.53458,
+          50.184776
+        ],
+        "samurai_rpg:tree_moon_cut": [
+          479.451776,
+          25.124767
+        ],
+        "samurai_rpg:tree_moon_great": [
+          475.07224,
+          75.183087
+        ],
+        "samurai_rpg:tree_sunrise": [
+          383.342177,
+          -25.121259
+        ],
+        "samurai_rpg:tree_sunset": [
+          383.342177,
+          25.121259
+        ]
+      }
+    },
+    {
+      "reference_radius": 124,
+      "offsets": {
+        "samurai_rpg:tree_root": [
+          0.0,
+          -0.0
+        ],
+        "samurai_rpg:tree_strength_1": [
+          186.0,
+          -0.0
+        ],
+        "samurai_rpg:tree_strength_2": [
+          310.0,
+          -0.0
+        ],
+        "samurai_rpg:tree_strength_3": [
+          465.0,
+          -0.0
+        ],
+        "samurai_rpg:tree_heated_blade": [
+          123.152954,
+          -20.479678
+        ],
+        "samurai_rpg:tree_discipline": [
+          123.152954,
+          20.479678
+        ],
+        "samurai_rpg:tree_issen_mastery": [
+          184.4757,
+          -30.704114
+        ],
+        "samurai_rpg:tree_issen_chain": [
+          214.537433,
+          -40.907294
+        ],
+        "samurai_rpg:tree_issen_light": [
+          247.435124,
+          -20.492647
+        ],
+        "samurai_rpg:tree_noto_mastery": [
+          184.4757,
+          30.704114
+        ],
+        "samurai_rpg:tree_noto_focus": [
+          214.537433,
+          40.907294
+        ],
+        "samurai_rpg:tree_noto_still": [
+          247.435124,
+          20.492647
+        ],
+        "samurai_rpg:tree_tenko_mastery": [
+          339.193111,
+          -40.952924
+        ],
+        "samurai_rpg:tree_tenko_pierce": [
+          368.191008,
+          -61.351545
+        ],
+        "samurai_rpg:tree_tenko_agility": [
+          371.576296,
+          -20.497187
+        ],
+        "samurai_rpg:tree_shinto_mastery": [
+          339.193111,
+          40.952924
+        ],
+        "samurai_rpg:tree_shinto_wind": [
+          371.576296,
+          20.497187
+        ],
+        "samurai_rpg:tree_shinto_peace": [
+          368.191008,
+          61.351545
+        ],
+        "samurai_rpg:tree_retreat": [
+          276.915576,
+          -40.935329
+        ],
+        "samurai_rpg:tree_flow": [
+          276.915576,
+          40.935329
+        ],
+        "samurai_rpg:tree_bushido_mastery": [
+          494.644449,
+          -40.976162
+        ],
+        "samurai_rpg:tree_bushido_reckless": [
+          523.048871,
+          -71.615352
+        ],
+        "samurai_rpg:tree_bushido_presence": [
+          526.677159,
+          -20.499636
+        ],
+        "samurai_rpg:tree_moon_mastery": [
+          494.644449,
+          40.976162
+        ],
+        "samurai_rpg:tree_moon_cut": [
+          526.677159,
+          20.499636
+        ],
+        "samurai_rpg:tree_moon_great": [
+          523.048871,
+          71.615352
+        ],
+        "samurai_rpg:tree_sunrise": [
+          433.152686,
+          -30.73897
+        ],
+        "samurai_rpg:tree_sunset": [
+          433.152686,
+          30.73897
+        ]
+      }
+    }
+  ],
+  "weapon_offsets": {
+    "samurai_rpg:tree_katana": [
+      0.0,
+      0.0
+    ],
+    "samurai_rpg:tree_parry_break": [
+      -37.0,
+      -32.0
+    ],
+    "samurai_rpg:tree_parry_calm": [
+      -37.0,
+      32.0
+    ]
+  }
+}

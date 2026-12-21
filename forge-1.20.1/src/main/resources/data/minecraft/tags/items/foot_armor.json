@@ -1,0 +1,15 @@
+{
+  "values": [
+    "samurai_rpg:samurai_boots",
+    "samurai_rpg:master_samurai_boots",
+    "samurai_rpg:netherite_samurai_boots",
+    {
+      "id": "samurai_rpg:crimson_moon_boots",
+      "required": false
+    },
+    {
+      "id": "samurai_rpg:black_oni_boots",
+      "required": false
+    }
+  ]
+}

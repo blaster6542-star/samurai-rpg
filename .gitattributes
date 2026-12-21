@@ -1,0 +1,4 @@
+# Preserve the original 1.0.7 source bytes for SOURCE_RECORD.json verification.
+* -text
+*.png binary
+*.jar binary

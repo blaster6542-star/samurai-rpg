@@ -1,0 +1,67 @@
+{
+  "weapons": {
+    "sakura_katana": {
+      "attack_damage": 9,
+      "attack_speed": 1.8,
+      "durability": 2031,
+      "enchantability": 15,
+      "repair": "minecraft:netherite_ingot"
+    },
+    "flint_katana": {
+      "attack_damage": 5,
+      "attack_speed": 1.8,
+      "durability": 131,
+      "enchantability": 5,
+      "repair": "minecraft:flint"
+    },
+    "iron_katana": {
+      "attack_damage": 6,
+      "attack_speed": 1.8,
+      "durability": 250,
+      "enchantability": 14,
+      "repair": "minecraft:iron_ingot"
+    },
+    "gold_katana": {
+      "attack_damage": 4,
+      "attack_speed": 1.8,
+      "durability": 32,
+      "enchantability": 22,
+      "repair": "minecraft:gold_ingot"
+    },
+    "diamond_katana": {
+      "attack_damage": 7,
+      "attack_speed": 1.8,
+      "durability": 1561,
+      "enchantability": 10,
+      "repair": "minecraft:diamond"
+    },
+    "netherite_katana": {
+      "attack_damage": 8,
+      "attack_speed": 1.8,
+      "durability": 2031,
+      "enchantability": 15,
+      "repair": "minecraft:netherite_ingot"
+    },
+    "dawn_katana": {
+      "attack_damage": 9,
+      "attack_speed": 1.8,
+      "durability": 2031,
+      "enchantability": 15,
+      "repair": "minecraft:gold_block"
+    },
+    "oni_katana": {
+      "attack_damage": 9,
+      "attack_speed": 1.8,
+      "durability": 2031,
+      "enchantability": 15,
+      "repair": "minecraft:crying_obsidian"
+    }
+  },
+  "passives": {
+    "ignite_armor_reduction": 0.15,
+    "ignite_damage_taken": 0.1,
+    "berserk_attack_damage_per_stack": 0.05,
+    "berserk_attack_speed_per_stack": 0.05,
+    "berserk_movement_per_stack": 0.05
+  }
+}

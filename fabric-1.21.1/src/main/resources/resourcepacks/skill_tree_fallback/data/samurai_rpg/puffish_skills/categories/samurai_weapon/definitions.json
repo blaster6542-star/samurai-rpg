@@ -1,0 +1,115 @@
+{
+  "samurai_tree_katana": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_katana"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_katana.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "samurai_rpg:iron_katana"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:conditional_attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "multiply_base",
+          "value": 0.025,
+          "condition": {
+            "equipment": {
+              "slot": "mainhand",
+              "tag": "samurai_rpg:katanas"
+            },
+            "translationKey": "samurai.weapon_condition"
+          }
+        }
+      },
+      {
+        "type": "skill_tree_rpgs:conditional_attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "operation": "multiply_base",
+          "value": 0.025,
+          "condition": {
+            "equipment": {
+              "slot": "mainhand",
+              "tag": "samurai_rpg:katanas"
+            },
+            "translationKey": "samurai.weapon_condition"
+          }
+        }
+      }
+    ]
+  },
+  "samurai_tree_parry_break": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_parry_break"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_parry_break.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/parry_break.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_parry_break"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_parry_calm": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_parry_calm"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_parry_calm.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/parry_calm.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_parry_calm"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

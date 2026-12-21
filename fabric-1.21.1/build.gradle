@@ -1,0 +1,68 @@
+plugins {
+    id 'net.fabricmc.fabric-loom-remap' version '1.15.5'
+}
+
+group = 'server.samurai'
+version = '1.0.7'
+
+base {
+    archivesName = 'samurai-rpg'
+}
+
+repositories {
+    maven {
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup 'maven.modrinth' }
+    }
+}
+
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.1'
+    mappings loom.officialMojangMappings()
+    modImplementation 'net.fabricmc:fabric-loader:0.16.14'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.116.18+1.21.1'
+
+    modImplementation 'maven.modrinth:spell-engine:PITgFMUu'
+    modImplementation 'maven.modrinth:spell-power:IyVyrKj8'
+    modImplementation 'maven.modrinth:armor-model-api:eqjiejBH'
+    modImplementation 'maven.modrinth:playeranimator:CkedfDp3'
+    modRuntimeOnly 'maven.modrinth:trinkets:JagCscwi'
+    modRuntimeOnly 'maven.modrinth:cloth-config:HpMb5wGb'
+    modCompileOnly 'maven.modrinth:better-combat:JJQpBecL'
+    modCompileOnly 'maven.modrinth:skill-tree:DW1WcXvI'
+    modCompileOnly 'maven.modrinth:hqQqvaa4:ppOVyisF'
+    modCompileOnly 'maven.modrinth:combat-roll:UkTSsgGt'
+    modCompileOnly 'maven.modrinth:entity-model-features:bkfKyHa9'
+    modCompileOnly 'maven.modrinth:entitytexturefeatures:iC7wxIMr'
+
+    // Enable optional integrations in an isolated development run.
+    if (providers.gradleProperty('integrationMods').isPresent()) {
+        modRuntimeOnly 'maven.modrinth:better-combat:JJQpBecL'
+        modRuntimeOnly 'maven.modrinth:critical-strike:8Ci3W6fL'
+        modRuntimeOnly 'maven.modrinth:armory-rpg-series:Dn09X5Dm'
+        modRuntimeOnly 'maven.modrinth:arsenal-rpg-series:uUEYqOXk'
+        modRuntimeOnly 'maven.modrinth:shield-api:rdcTHSZH'
+        modRuntimeOnly 'maven.modrinth:skill-tree:DW1WcXvI'
+        modRuntimeOnly 'maven.modrinth:hqQqvaa4:ppOVyisF'
+        modRuntimeOnly 'maven.modrinth:ranged-weapon-api:D23XVjUe'
+        modRuntimeOnly 'maven.modrinth:combat-roll:UkTSsgGt'
+    }
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+tasks.withType(AbstractArchiveTask).configureEach {
+    reproducibleFileOrder = true
+    preserveFileTimestamps = false
+}
+
+remapJar {
+    archiveFileName = "samurai-rpg-${version}-fabric-1.21.1.jar"
+}

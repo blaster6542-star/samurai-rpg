@@ -1,0 +1,916 @@
+{
+  "samurai_tree_root": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_root"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_root.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "spell_engine:spell_book",
+        "components": {
+          "spell_engine:item_model": "samurai_rpg:item/spell_book/samurai"
+        }
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "multiply_base",
+          "value": 0.005
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "operation": "multiply_base",
+          "value": 0.005
+        }
+      }
+    ]
+  },
+  "samurai_tree_strength_1": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_strength_1"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_strength_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "samurai_rpg:iron_katana"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "multiply_base",
+          "value": 0.005
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "operation": "multiply_base",
+          "value": 0.005
+        }
+      }
+    ]
+  },
+  "samurai_tree_strength_2": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_strength_2"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_strength_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "samurai_rpg:iron_katana"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "multiply_base",
+          "value": 0.005
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "operation": "multiply_base",
+          "value": 0.005
+        }
+      }
+    ]
+  },
+  "samurai_tree_strength_3": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_strength_3"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_strength_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "samurai_rpg:iron_katana"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "multiply_base",
+          "value": 0.005
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "operation": "multiply_base",
+          "value": 0.005
+        }
+      }
+    ]
+  },
+  "samurai_tree_heated_blade": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_heated_blade"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_heated_blade.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/heated_blade.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_heated_blade"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_discipline": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_discipline"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_discipline.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/discipline.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_discipline"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_issen_mastery": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_issen_mastery"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_issen_mastery.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/issen_mastery.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_issen_mastery"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_issen_chain": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_issen_chain"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_issen_chain.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/issen_chain.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_issen_chain"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_issen_light": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_issen_light"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_issen_light.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/issen_light.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_issen_light"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_noto_mastery": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_noto_mastery"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_noto_mastery.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/noto_mastery.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_noto_mastery"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_noto_focus": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_noto_focus"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_noto_focus.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/noto_focus.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_noto_focus"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_noto_still": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_noto_still"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_noto_still.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/noto_still.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_noto_still"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_tenko_mastery": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_tenko_mastery"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_tenko_mastery.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/tenko_mastery.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_tenko_mastery"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_tenko_pierce": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_tenko_pierce"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_tenko_pierce.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/tenko_pierce.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_tenko_pierce"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_tenko_agility": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_tenko_agility"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_tenko_agility.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/tenko_agility.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_tenko_agility"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_shinto_mastery": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_shinto_mastery"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_shinto_mastery.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/shinto_mastery.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_shinto_mastery"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_shinto_wind": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_shinto_wind"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_shinto_wind.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/shinto_wind.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_shinto_wind"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_shinto_peace": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_shinto_peace"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_shinto_peace.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/shinto_peace.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_shinto_peace"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_retreat": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_retreat"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_retreat.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/retreat.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_retreat"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_flow": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_flow"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_flow.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/flow.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_flow"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_bushido_mastery": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_bushido_mastery"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_bushido_mastery.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/bushido_mastery.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_bushido_mastery"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_bushido_reckless": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_bushido_reckless"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_bushido_reckless.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/bushido_reckless.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_bushido_reckless"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_bushido_presence": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_bushido_presence"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_bushido_presence.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/bushido_presence.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_bushido_presence"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_moon_mastery": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_moon_mastery"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_moon_mastery.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/moon_mastery.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_moon_mastery"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_moon_cut": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_moon_cut"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_moon_cut.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/moon_cut.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_moon_cut"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_moon_great": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_moon_great"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_moon_great.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/moon_great.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_moon_great"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_sunrise": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_sunrise"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_sunrise.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/sunrise.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "skill_tree_rpgs:spell",
+        "data": {
+          "containers": [
+            {
+              "access": "NONE",
+              "spell_ids": [
+                "samurai_rpg:tree_sunrise"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "samurai_tree_sunset": {
+    "title": {
+      "translate": "skill.samurai_rpg.tree_sunset"
+    },
+    "description": {
+      "translate": "skill.samurai_rpg.tree_sunset.desc"
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "samurai_rpg:textures/skill_tree/sunset.png"
+      }
+    },
+    "required_mods": [
+      "samurai_rpg"
+    ],
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "multiply_base",
+          "value": 0.15
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "operation": "multiply_base",
+          "value": -0.2
+        }
+      }
+    ]
+  }
+}

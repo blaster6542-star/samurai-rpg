@@ -1,0 +1,15 @@
+{
+  "values": [
+    "samurai_rpg:samurai_leggings",
+    "samurai_rpg:master_samurai_leggings",
+    "samurai_rpg:netherite_samurai_leggings",
+    {
+      "id": "samurai_rpg:crimson_moon_leggings",
+      "required": false
+    },
+    {
+      "id": "samurai_rpg:black_oni_leggings",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Samurai RPG Class
+
+Files: README.md BUILDING.md THIRD_PARTY.md UPLOAD.md NOTICE SOURCE_RECORD.json
+ scripts/* neoforge-1.21.1/src/* fabric-1.21.1/src/* forge-1.20.1/src/*
+ */build.gradle */settings.gradle */gradle.properties */build-dependencies.json
+Copyright: 2026 ChocopieK
+License: GPL-3.0-only
+
+Files: */gradlew */gradlew.bat */gradle/wrapper/gradle-wrapper.jar
+Copyright: The Gradle authors
+License: Apache-2.0
+Comment: See LICENSES/Gradle-LICENSE and LICENSES/Gradle-NOTICE.

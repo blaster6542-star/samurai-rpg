@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "armory_rpgs:epic_armor_upgrade"
+  },
+  "base": {
+    "item": "samurai_rpg:master_samurai_leggings"
+  },
+  "addition": {
+    "item": "armory_rpgs:champion_upgrade_crystal"
+  },
+  "result": {
+    "id": "samurai_rpg:crimson_moon_leggings",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "armory_rpgs"
+    }
+  ]
+}

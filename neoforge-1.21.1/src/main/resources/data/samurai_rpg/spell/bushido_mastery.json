@@ -1,0 +1,12 @@
+{
+  "school": "spell_power:physical_melee",
+  "range": 0,
+  "tier": 1,
+  "type": "MODIFIER",
+  "modifiers": [
+    {
+      "spell_pattern": "samurai_rpg:bushido",
+      "cooldown_duration_deduct": 1
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "folder": "libs",
+    "file": "armor_model_api-forge-1.0.0+1.20.1-1.jar",
+    "sha256": "9f866b9b5e500b41414be8224027820a14767d94d5e37c2ff72eaa7a13fe1e56",
+    "sha512": "d8ae7bf65e4673e3412521ad5b8e7fd1e39857c59eab8529b796ec62f8196cb706ffcf6e7a0dd7d936dfc66cd89c0ba9fa8abf2dd3130c3bbb5914e40824a1ff"
+  },
+  {
+    "folder": "libs",
+    "file": "bettercombat-forge-1.9.0+1.20.1-1.jar",
+    "sha256": "49c69dccf2c641246b4e3deca81ebac21f0ee119e81fc713b838b8e33569eea1",
+    "sha512": "0778902ce693ae56afd9a928e0629470095dff0324c6856fc45ee51a8efcfa622cc22edaa07ed40814d3b13851d62b27d144e9858e5209a6cf70fd3651f081e8"
+  },
+  {
+    "folder": "libs",
+    "file": "cloth-config-11.1.136-forge-1.jar",
+    "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2",
+    "sha512": "137c4af99c53d77317cbfb1cc8c49fc2761708b49d1992f51fd846960df41dde3a83519c987e081508d4ed90c603566f3d5a6cb620ad9d85b8f4de59aa9115ef"
+  },
+  {
+    "folder": "libs",
+    "file": "combatroll-forge-1.3.3+1.20.1-1.jar",
+    "sha256": "e20a4693ff734e5c61dc3fcc32e77c6b850722f2e208728e8643e279d6085b30",
+    "sha512": "0839e7b1a83dcc7a5eb42824d46ca4544a3f4ac376bd12a85509da00ae2737d836aaebf6fed6d2aa05ebcd816cff26dc3febe3b32f531b3ca3814ba2ade9c782"
+  },
+  {
+    "folder": "libs",
+    "file": "critical_strike-forge-1.0.4-1.jar",
+    "sha256": "e6cdeeafb0eeec7ebe26dfbd11ac0d2313445bd0141eca844b93ad2b43c8489d",
+    "sha512": "50b120ba006ed8be538fe4cfaf4510443713f58b6d737da3c0cd24a88b12c68e7537da18b9bcb10e2516188ec30fdb7085c099d3c81e6e354474a1e58d985dfe"
+  },
+  {
+    "folder": "libs",
+    "file": "curios-forge-5.14.1+1.20.1-1.jar",
+    "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+    "sha512": "1373f95fd111c977db2f6adcef8e4eb486a2d926a3e17374692dee4ac3d65857de6446c16922b531aa5ace2c23c666a7fcc28c720b2917c1e04808d15648ba87"
+  },
+  {
+    "folder": "libs",
+    "file": "player-animation-lib-forge-1.0.2-rc1+1.20-1.jar",
+    "sha256": "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691",
+    "sha512": "cb9f6a3aaa943823a85fdd716ddb3c7623af2b3520926c3a98d170c52d31908894808fb61c52bea39bae622dbab59d50b4bad56f7ca0533a9c3350d412c33729"
+  },
+  {
+    "folder": "libs",
+    "file": "puffish_skills-0.19.2-1.20-forge-1.jar",
+    "sha256": "b5df0b2d3561486076bdfa9318cf143d05b3eab0ccb93a009b396eee1312ca8d",
+    "sha512": "5e9392f66663d197b1a2c938b64f19ba2c66e593ffe514838ffb64700bd2cffaf29935c3d2f07855b3b6a9f1cc7c939031f666164f029670daca421750cbe4a6"
+  },
+  {
+    "folder": "libs",
+    "file": "ranged_weapon_api-forge-2.3.4+1.20.1-1.jar",
+    "sha256": "f39b67ba0294dd1fa52c3b62aedcc8e19b972dd76f6eeb234b9c9f001201743d",
+    "sha512": "3e68d88e50c83244234cc8e8e70a34be094147305aaee866ee26796c3154bba2452be7ba7f21a07847965719cd07929b91e00ea54a78237a932c07b748ad4ecb"
+  },
+  {
+    "folder": "libs",
+    "file": "shield_api-forge-2.2.0+1.20.1-1.jar",
+    "sha256": "25c66aff657fe190202b7e6d775d105fce44c11a481a3c0aa123f28eeb8a45d4",
+    "sha512": "17b1cf2ced911786f9553c1e499d062e52e218153720815f1e3e1aea404b85aef9b88dec5387eecbfb3a9ded152ade7639449f5b94f2273ee1a4443c29ac96e8"
+  },
+  {
+    "folder": "libs",
+    "file": "skill_tree-forge-1.6.2+1.20.1-1.jar",
+    "sha256": "654de933b69500ce0d72c83a7a5898c880bc018213dc287f81eef8d78b12c35f",
+    "sha512": "cfc06a7a1278bd3758491419905b282dd4738569cd0b4080b33a6326f3682495a1763994601700df62485dec1dc951de78836e86b1fd6445c19aecd578f7f81d"
+  },
+  {
+    "folder": "libs",
+    "file": "spell_engine-forge-1.10.10+1.20.1-1.jar",
+    "sha256": "db7996c0fca65d50c9392dbc514c4de8a7ecccd1d8582052849515b9e7c3a1f8",
+    "sha512": "7756bf1ae0a610aabc29cb35a87f46090d897ee89cc3ce77907ed404b90598911b65398fc9f9f3afd3eaa150b7f102e78049a56e17bb80a446a69860f70b1c1d"
+  },
+  {
+    "folder": "libs",
+    "file": "spell_power-forge-1.6.1+1.20.1-1.jar",
+    "sha256": "03dd31bebf21816a1199454b635e8713e78a5e3bb7ce817618db06aa198e8f48",
+    "sha512": "d86a6e016706321ed9ba0709f4064d494919fef4342caef4876b90217c99d25343e2cc0099c5fe1b6ebf2b8045a67ed3731d0757ac7a0be6b59bca359bb83785"
+  },
+  {
+    "folder": "compile-libs",
+    "file": "entity_model_features-3.3.12-1.20.1-forge-1.jar",
+    "sha256": "d7caedcb7c848d605a9f075c71e0d13ad5194326e55a6f45a50a97a3d8d87920",
+    "sha512": "caef975883a15f7ec34010bce5bc81d4eea16f31204c04eb378ac5488a8d5874b0ffc2c396656e20d3bd287eb2061a956c85a7e58e98a78f727c86e5f4f334ab"
+  },
+  {
+    "folder": "compile-libs",
+    "file": "entity_texture_features-7.2.7-1.20.1-forge-1.jar",
+    "sha256": "9a1a335b50026c1a2770254cd5f89f2f5c85f35a0a8ffeb1de9663c8b356c588",
+    "sha512": "db929c8ec04b1a2d0aa7156d70483c252a77dadeef565e5fb51ab00b0975e2e71a1ea924506222648b06d8d44a2f3b9cdc4c62ef8b183c20302a70ad871fa006"
+  }
+]

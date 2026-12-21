@@ -1,0 +1,32 @@
+{
+  "parent": "samurai_rpg:samurai_binding",
+  "display": {
+    "icon": {
+      "nbt": "{spell_engine:{item_model:\"samurai_rpg:item/spell_book/samurai\"}}",
+      "item": "spell_engine:spell_book"
+    },
+    "title": {
+      "translate": "samurai.book_complete"
+    },
+    "description": {
+      "translate": "samurai.book_complete.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "bound": {
+      "trigger": "spell_engine:spell_binding",
+      "conditions": {
+        "spell_pool": "samurai_rpg:spell_book/samurai",
+        "complete": true
+      }
+    }
+  },
+  "requirements": [
+    [
+      "bound"
+    ]
+  ]
+}

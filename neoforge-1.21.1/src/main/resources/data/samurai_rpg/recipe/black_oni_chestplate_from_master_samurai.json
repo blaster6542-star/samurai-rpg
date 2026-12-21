@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "armory_rpgs:epic_armor_upgrade"
+  },
+  "base": {
+    "item": "samurai_rpg:master_samurai_chestplate"
+  },
+  "addition": {
+    "item": "armory_rpgs:champion_forgotten_upgrade_crystal"
+  },
+  "result": {
+    "id": "samurai_rpg:black_oni_chestplate",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "armory_rpgs"
+    }
+  ]
+}

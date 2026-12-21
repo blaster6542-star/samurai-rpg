@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "samurai_rpg:practice_katana",
+    "samurai_rpg:flint_katana",
+    "samurai_rpg:iron_katana",
+    "samurai_rpg:gold_katana",
+    "samurai_rpg:diamond_katana",
+    "samurai_rpg:netherite_katana",
+    {
+      "id": "samurai_rpg:dawn_katana",
+      "required": false
+    },
+    {
+      "id": "samurai_rpg:oni_katana",
+      "required": false
+    },
+    {
+      "id": "samurai_rpg:sakura_katana",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "samurai_rpg:black_oni_helmet",
+      "required": false
+    },
+    {
+      "id": "samurai_rpg:black_oni_chestplate",
+      "required": false
+    },
+    {
+      "id": "samurai_rpg:black_oni_leggings",
+      "required": false
+    },
+    {
+      "id": "samurai_rpg:black_oni_boots",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "sets": {
+    "samurai": {
+      "defense": {
+        "helmet": 2,
+        "chestplate": 4,
+        "leggings": 4,
+        "boots": 1
+      },
+      "toughness_per_piece": 0,
+      "attack_damage_per_piece": 0.02,
+      "attack_speed_per_piece": 0.02,
+      "movement_speed_per_piece": 0,
+      "durability_multiplier": 15,
+      "enchantability": 9,
+      "repair": "minecraft:iron_ingot"
+    },
+    "master_samurai": {
+      "defense": {
+        "helmet": 2,
+        "chestplate": 6,
+        "leggings": 5,
+        "boots": 2
+      },
+      "toughness_per_piece": 0,
+      "attack_damage_per_piece": 0.035,
+      "attack_speed_per_piece": 0.025,
+      "movement_speed_per_piece": 0,
+      "durability_multiplier": 25,
+      "enchantability": 12,
+      "repair": "minecraft:gold_ingot"
+    },
+    "netherite_samurai": {
+      "defense": {
+        "helmet": 2,
+        "chestplate": 6,
+        "leggings": 5,
+        "boots": 2
+      },
+      "toughness_per_piece": 1,
+      "attack_damage_per_piece": 0.04,
+      "attack_speed_per_piece": 0.03,
+      "movement_speed_per_piece": 0,
+      "durability_multiplier": 37,
+      "enchantability": 15,
+      "repair": "minecraft:netherite_ingot"
+    },
+    "crimson_moon": {
+      "defense": {
+        "helmet": 4,
+        "chestplate": 9,
+        "leggings": 7,
+        "boots": 4
+      },
+      "toughness_per_piece": 2.5,
+      "attack_damage_per_piece": 0.06,
+      "attack_speed_per_piece": 0.02,
+      "movement_speed_per_piece": 0,
+      "durability_multiplier": 40,
+      "enchantability": 18,
+      "repair": "minecraft:netherite_ingot"
+    },
+    "black_oni": {
+      "defense": {
+        "helmet": 3,
+        "chestplate": 7,
+        "leggings": 6,
+        "boots": 2
+      },
+      "toughness_per_piece": 1,
+      "attack_damage_per_piece": 0.04,
+      "attack_speed_per_piece": 0.04,
+      "movement_speed_per_piece": 0,
+      "durability_multiplier": 40,
+      "enchantability": 18,
+      "repair": "minecraft:netherite_ingot"
+    }
+  }
+}

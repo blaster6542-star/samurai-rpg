@@ -1,0 +1,170 @@
+{
+  "samurai_rpg:tree_root": {
+    "definition": "samurai_tree_root",
+    "x": 0.0,
+    "y": -0.0,
+    "root": true
+  },
+  "samurai_rpg:tree_strength_1": {
+    "definition": "samurai_tree_strength_1",
+    "x": 96.0,
+    "y": 0.0,
+    "root": false
+  },
+  "samurai_rpg:tree_strength_2": {
+    "definition": "samurai_tree_strength_2",
+    "x": 256.0,
+    "y": 0.0,
+    "root": false
+  },
+  "samurai_rpg:tree_strength_3": {
+    "definition": "samurai_tree_strength_3",
+    "x": 416.0,
+    "y": 0.0,
+    "root": false
+  },
+  "samurai_rpg:tree_heated_blade": {
+    "definition": "samurai_tree_heated_blade",
+    "x": 62.030134,
+    "y": -25.029514,
+    "root": false
+  },
+  "samurai_rpg:tree_discipline": {
+    "definition": "samurai_tree_discipline",
+    "x": 62.030134,
+    "y": 25.029514,
+    "root": false
+  },
+  "samurai_rpg:tree_issen_mastery": {
+    "definition": "samurai_tree_issen_mastery",
+    "x": 122.383852,
+    "y": -49.844689,
+    "root": false
+  },
+  "samurai_rpg:tree_issen_chain": {
+    "definition": "samurai_tree_issen_chain",
+    "x": 148.976726,
+    "y": -74.312877,
+    "root": false
+  },
+  "samurai_rpg:tree_issen_light": {
+    "definition": "samurai_tree_issen_light",
+    "x": 158.76729,
+    "y": -25.092388,
+    "root": false
+  },
+  "samurai_rpg:tree_noto_mastery": {
+    "definition": "samurai_tree_noto_mastery",
+    "x": 122.383852,
+    "y": 49.844689,
+    "root": false
+  },
+  "samurai_rpg:tree_noto_focus": {
+    "definition": "samurai_tree_noto_focus",
+    "x": 158.76729,
+    "y": 25.092388,
+    "root": false
+  },
+  "samurai_rpg:tree_noto_still": {
+    "definition": "samurai_tree_noto_still",
+    "x": 148.976726,
+    "y": 74.312877,
+    "root": false
+  },
+  "samurai_rpg:tree_tenko_mastery": {
+    "definition": "samurai_tree_tenko_mastery",
+    "x": 252.417148,
+    "y": -50.094823,
+    "root": false
+  },
+  "samurai_rpg:tree_tenko_pierce": {
+    "definition": "samurai_tree_tenko_pierce",
+    "x": 313.185881,
+    "y": -74.986096,
+    "root": false
+  },
+  "samurai_rpg:tree_tenko_agility": {
+    "definition": "samurai_tree_tenko_agility",
+    "x": 319.241031,
+    "y": -25.117455,
+    "root": false
+  },
+  "samurai_rpg:tree_shinto_mastery": {
+    "definition": "samurai_tree_shinto_mastery",
+    "x": 252.417148,
+    "y": 50.094823,
+    "root": false
+  },
+  "samurai_rpg:tree_shinto_wind": {
+    "definition": "samurai_tree_shinto_wind",
+    "x": 319.241031,
+    "y": 25.117455,
+    "root": false
+  },
+  "samurai_rpg:tree_shinto_peace": {
+    "definition": "samurai_tree_shinto_peace",
+    "x": 313.185881,
+    "y": 74.986096,
+    "root": false
+  },
+  "samurai_rpg:tree_retreat": {
+    "definition": "samurai_tree_retreat",
+    "x": 223.013547,
+    "y": -25.106911,
+    "root": false
+  },
+  "samurai_rpg:tree_flow": {
+    "definition": "samurai_tree_flow",
+    "x": 223.013547,
+    "y": 25.106911,
+    "root": false
+  },
+  "samurai_rpg:tree_bushido_mastery": {
+    "definition": "samurai_tree_bushido_mastery",
+    "x": 413.53458,
+    "y": -50.184776,
+    "root": false
+  },
+  "samurai_rpg:tree_bushido_reckless": {
+    "definition": "samurai_tree_bushido_reckless",
+    "x": 479.451776,
+    "y": -25.124767,
+    "root": false
+  },
+  "samurai_rpg:tree_bushido_presence": {
+    "definition": "samurai_tree_bushido_presence",
+    "x": 475.07224,
+    "y": -75.183087,
+    "root": false
+  },
+  "samurai_rpg:tree_moon_mastery": {
+    "definition": "samurai_tree_moon_mastery",
+    "x": 413.53458,
+    "y": 50.184776,
+    "root": false
+  },
+  "samurai_rpg:tree_moon_cut": {
+    "definition": "samurai_tree_moon_cut",
+    "x": 479.451776,
+    "y": 25.124767,
+    "root": false
+  },
+  "samurai_rpg:tree_moon_great": {
+    "definition": "samurai_tree_moon_great",
+    "x": 475.07224,
+    "y": 75.183087,
+    "root": false
+  },
+  "samurai_rpg:tree_sunrise": {
+    "definition": "samurai_tree_sunrise",
+    "x": 383.342177,
+    "y": -25.121259,
+    "root": false
+  },
+  "samurai_rpg:tree_sunset": {
+    "definition": "samurai_tree_sunset",
+    "x": 383.342177,
+    "y": 25.121259,
+    "root": false
+  }
+}

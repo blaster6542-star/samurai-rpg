@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "samurai_rpg:crimson_moon_helmet",
+      "required": false
+    },
+    {
+      "id": "samurai_rpg:crimson_moon_chestplate",
+      "required": false
+    },
+    {
+      "id": "samurai_rpg:crimson_moon_leggings",
+      "required": false
+    },
+    {
+      "id": "samurai_rpg:crimson_moon_boots",
+      "required": false
+    }
+  ]
+}

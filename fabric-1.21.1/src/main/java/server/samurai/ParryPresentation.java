@@ -1,0 +1,46 @@
+package server.samurai;
+import java.util.*;import java.util.function.Consumer;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.network.RegistryFriendlyByteBuf;import net.minecraft.network.codec.StreamCodec;
+import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
+
+
+import net.spell_engine.utils.AnimationHelper;import net.spell_engine.api.spell.fx.PlayerAnimation;
+import net.spell_engine.internals.casting.SpellCast;
+
+/** Server-authored presentation state; never swaps inventory or changes parry rules. */
+public final class ParryPresentation {
+ public static final int SAKURA_COUNTER_PHASE=3;
+ public record Motion(int actor,int phase) implements CustomPacketPayload {
+  public static final Type<Motion> TYPE=new Type<>(Samurai.id("parry_motion"));
+  public static final StreamCodec<RegistryFriendlyByteBuf,Motion> CODEC=StreamCodec.of((b,p)->{b.writeVarInt(p.actor);b.writeByte(p.phase);},b->new Motion(b.readVarInt(),b.readByte()));
+  public Type<? extends CustomPacketPayload> type(){return TYPE;}
+ }
+ public static Consumer<Motion> receiver=p->{};
+ record State(int phase,long until){}
+ static final Map<UUID,State> states=new HashMap<>();
+ public static void registerPayload(){net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry.playS2C().register(Motion.TYPE,Motion.CODEC);}
+ public static void register(){
+  net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents.DISCONNECT.register((handler,server)->states.remove(handler.player.getUUID()));
+  net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents.END_SERVER_TICK.register(server->{
+   for(var p:server.getPlayerList().getPlayers()){
+    var state=states.get(p.getUUID());if(state==null)continue;
+    boolean invalid=!p.isAlive()||p.isSpectator()||!(p.getMainHandItem().getItem() instanceof Samurai.Katana);
+    boolean expired=p.serverLevel().getGameTime()>=state.until||(state.phase==0&&!p.hasEffect(Samurai.PARRY));
+    if(invalid||expired){states.remove(p.getUUID());send(p,2);if(invalid||state.phase==0)animation(p,"parry_reset");}
+   }
+  });
+ }
+ static void animation(ServerPlayer p,String id){
+  var watchers=p.serverLevel().players().stream().filter(q->q!=p&&q.distanceToSqr(p)<64*64).toList();
+  AnimationHelper.sendAnimation(p,watchers,SpellCast.Animation.RELEASE,new PlayerAnimation("samurai_rpg:"+id),3.25f);
+ }
+ static void send(ServerPlayer p,int phase){SamuraiNetwork.sendNear(p.serverLevel(),p.position(),new Motion(p.getId(),phase));}
+ public static void guard(ServerPlayer p,int ticks){states.put(p.getUUID(),new State(0,p.serverLevel().getGameTime()+ticks));send(p,0);animation(p,"parry_ready");}
+ public static void counter(ServerPlayer p){
+  states.put(p.getUUID(),new State(1,p.serverLevel().getGameTime()+19));
+  send(p,KatanaVariants.isSakura(p.getMainHandItem())?SAKURA_COUNTER_PHASE:1);
+  animation(p,"parry_counter_left");
+ }
+ public static void interrupt(ServerPlayer p){ParryCounter.cancel(p);if(states.remove(p.getUUID())!=null)send(p,2);}
+}

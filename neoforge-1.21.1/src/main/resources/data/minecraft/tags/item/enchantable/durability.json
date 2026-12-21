@@ -1,0 +1,67 @@
+{
+  "replace": false,
+  "values": [
+    "samurai_rpg:practice_katana",
+    "samurai_rpg:flint_katana",
+    "samurai_rpg:iron_katana",
+    "samurai_rpg:gold_katana",
+    "samurai_rpg:diamond_katana",
+    "samurai_rpg:netherite_katana",
+    {
+      "id": "samurai_rpg:dawn_katana",
+      "required": false
+    },
+    {
+      "id": "samurai_rpg:oni_katana",
+      "required": false
+    },
+    "samurai_rpg:samurai_helmet",
+    "samurai_rpg:samurai_chestplate",
+    "samurai_rpg:samurai_leggings",
+    "samurai_rpg:samurai_boots",
+    "samurai_rpg:master_samurai_helmet",
+    "samurai_rpg:master_samurai_chestplate",
+    "samurai_rpg:master_samurai_leggings",
+    "samurai_rpg:master_samurai_boots",
+    "samurai_rpg:netherite_samurai_helmet",
+    "samurai_rpg:netherite_samurai_chestplate",
+    "samurai_rpg:netherite_samurai_leggings",
+    "samurai_rpg:netherite_samurai_boots",
+    {
+      "id": "samurai_rpg:crimson_moon_helmet",
+      "required": false
+    },
+    {
+      "id": "samurai_rpg:crimson_moon_chestplate",
+      "required": false
+    },
+    {
+      "id": "samurai_rpg:crimson_moon_leggings",
+      "required": false
+    },
+    {
+      "id": "samurai_rpg:crimson_moon_boots",
+      "required": false
+    },
+    {
+      "id": "samurai_rpg:black_oni_helmet",
+      "required": false
+    },
+    {
+      "id": "samurai_rpg:black_oni_chestplate",
+      "required": false
+    },
+    {
+      "id": "samurai_rpg:black_oni_leggings",
+      "required": false
+    },
+    {
+      "id": "samurai_rpg:black_oni_boots",
+      "required": false
+    },
+    {
+      "id": "samurai_rpg:sakura_katana",
+      "required": false
+    }
+  ]
+}

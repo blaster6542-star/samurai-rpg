@@ -1,0 +1,22 @@
+{
+  "normal": {
+    "bidirectional": [
+      [
+        "issen",
+        "tenko"
+      ],
+      [
+        "noto",
+        "shinto_mekkyaku"
+      ],
+      [
+        "tenko",
+        "bushido"
+      ],
+      [
+        "shinto_mekkyaku",
+        "full_moon"
+      ]
+    ]
+  }
+}

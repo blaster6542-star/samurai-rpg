@@ -1,0 +1,13 @@
+{
+  "dash_distance": 8,
+  "thrust_reach": 3.5,
+  "moon_reach": 2,
+  "moon_angle": 150,
+  "parry_angle": 180,
+  "noto_multiplier": 1.5,
+  "attack_damage": 0.07,
+  "attack_speed": 0.07,
+  "movement_speed": 0.07,
+  "crit_chance_points": 7,
+  "crit_damage_points": 7
+}

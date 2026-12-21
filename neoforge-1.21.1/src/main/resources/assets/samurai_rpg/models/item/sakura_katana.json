@@ -1,0 +1,6 @@
+{
+  "parent": "samurai_rpg:item/diamond_katana",
+  "textures": {
+    "layer0": "samurai_rpg:item/sakura_katana"
+  }
+}

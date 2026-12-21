@@ -1,0 +1,15 @@
+{
+  "values": [
+    "samurai_rpg:samurai_chestplate",
+    "samurai_rpg:master_samurai_chestplate",
+    "samurai_rpg:netherite_samurai_chestplate",
+    {
+      "id": "samurai_rpg:crimson_moon_chestplate",
+      "required": false
+    },
+    {
+      "id": "samurai_rpg:black_oni_chestplate",
+      "required": false
+    }
+  ]
+}

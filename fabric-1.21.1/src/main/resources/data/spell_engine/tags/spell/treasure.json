@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "#samurai_rpg:spell_scroll/samurai_issen",
+      "required": false
+    },
+    {
+      "id": "#samurai_rpg:spell_scroll/samurai_noto",
+      "required": false
+    },
+    {
+      "id": "#samurai_rpg:spell_scroll/samurai_tenko",
+      "required": false
+    },
+    {
+      "id": "#samurai_rpg:spell_scroll/samurai_shinto_mekkyaku",
+      "required": false
+    },
+    {
+      "id": "#samurai_rpg:spell_scroll/samurai_bushido",
+      "required": false
+    },
+    {
+      "id": "#samurai_rpg:spell_scroll/samurai_full_moon",
+      "required": false
+    }
+  ]
+}
