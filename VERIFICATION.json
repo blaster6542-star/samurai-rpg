@@ -1,76 +1,178 @@
 {
-  "status": "PASS",
-  "version": "1.0.7",
-  "license": "GPL-3.0-only",
-  "scope": "Source coverage; actual recompilation of all three ports; comparison of all classes/resources. One Fabric anonymous constructor differs only in parameter/debug names, proven by constant-pool normalization; all instructions are unchanged. Corrected binaries retain every original class byte. No new game/server session was launched.",
-  "build_environment": "Windows, local pinned dependencies/caches. NeoForge/Fabric JDK21; Forge Java17 toolchain. Fresh remote dependency downloads and other OSes not tested.",
-  "modules": {
+  "version": "1.0.8",
+  "scope": "Dedicated server startup and tree integration. Client UI, player combat and existing saves were not tested.",
+  "shared_tree_tests": "With Skills 0.19.2, verify all 28 class and 3 weapon nodes, then break both layout anchors and reload. Verify fallback tabs and no partial merge. Restore, reload, verify merged tabs without duplicates. The absent case tests startup only.",
+  "classes": "Archers, Paladins & Priests, Rogues & Warriors, Wizards",
+  "mrpg": "NeoForge with More RPG Classes Skill Tree 1.3.1 and additional classes",
+  "builds": {
     "neoforge-1.21.1": {
-      "build": "PASS",
-      "java_source_files": 81,
-      "identical_gameplay_classes": 135,
-      "changed_gameplay_classes": [],
-      "recompiled_byte_identical_classes": 135,
-      "recompiled_parameter_name_only_differences": [],
-      "changed_original_entries": [
-        "META-INF/neoforge.mods.toml"
-      ],
-      "added_legal_entries": [
-        "META-INF/LICENSE",
-        "META-INF/NOTICE"
-      ],
-      "original_sha256": "1b9c0a96879b9c0e98a88d4129dfb0064545bab2d843d43b9ce4815cb78f4f01",
-      "gpl_binary_sha256": "652095e231eb21f305ffe7410927d726d9b18d66194e8c417f57ba9bdff2ecf6",
-      "gpl_binary": "samurai-rpg-1.0.7.jar"
+      "file": "samurai-rpg-1.0.8.jar",
+      "sha256": "2e19e1d8896532cc7285e0a747feeb10bb0523d5da9fcb19cf5e3cd3a76373ad",
+      "classes": 135,
+      "skill_tree_1_7_0_sha256": "55a5f89afc6be37763dd428b02addb7fa664577932ec064f989200b8a580e897",
+      "tests": {
+        "latest": {
+          "passed": true,
+          "skill_tree": "1.7.0",
+          "checks": [
+            "SAMURAI_TREE_CHECK class shared=28 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK weapon shared=15 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK class shared=0 merged=false fallback=true",
+            "SAMURAI_TREE_CHECK weapon shared=12 merged=false fallback=true",
+            "SAMURAI_TREE_CHECK class shared=28 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK weapon shared=15 merged=true fallback=false",
+            "SAMURAI_TREE_PASS"
+          ]
+        },
+        "classes": {
+          "passed": true,
+          "skill_tree": "1.7.0",
+          "checks": [
+            "SAMURAI_TREE_CHECK class shared=252 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK weapon shared=51 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK class shared=224 merged=false fallback=true",
+            "SAMURAI_TREE_CHECK weapon shared=48 merged=false fallback=true",
+            "SAMURAI_TREE_CHECK class shared=252 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK weapon shared=51 merged=true fallback=false",
+            "SAMURAI_TREE_PASS"
+          ]
+        },
+        "old": {
+          "passed": true,
+          "skill_tree": "1.6.1",
+          "checks": [
+            "SAMURAI_TREE_CHECK class shared=28 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK weapon shared=15 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK class shared=0 merged=false fallback=true",
+            "SAMURAI_TREE_CHECK weapon shared=12 merged=false fallback=true",
+            "SAMURAI_TREE_CHECK class shared=28 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK weapon shared=15 merged=true fallback=false",
+            "SAMURAI_TREE_PASS"
+          ]
+        },
+        "absent": {
+          "passed": true,
+          "skill_tree": null,
+          "checks": []
+        },
+        "mrpg": {
+          "passed": true,
+          "skill_tree": "1.7.0",
+          "checks": [
+            "SAMURAI_TREE_CHECK class shared=504 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK weapon shared=78 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK class shared=476 merged=false fallback=true",
+            "SAMURAI_TREE_CHECK weapon shared=75 merged=false fallback=true",
+            "SAMURAI_TREE_CHECK class shared=504 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK weapon shared=78 merged=true fallback=false",
+            "SAMURAI_TREE_PASS"
+          ]
+        }
+      }
     },
     "fabric-1.21.1": {
-      "build": "PASS",
-      "java_source_files": 88,
-      "identical_gameplay_classes": 139,
-      "changed_gameplay_classes": [],
-      "recompiled_byte_identical_classes": 138,
-      "recompiled_parameter_name_only_differences": [
-        "server/samurai/CombatData$1.class"
-      ],
-      "changed_original_entries": [
-        "fabric.mod.json"
-      ],
-      "added_legal_entries": [
-        "META-INF/LICENSE",
-        "META-INF/NOTICE"
-      ],
-      "original_sha256": "14668f29e6015a628340f515ae8cd8f1147afa46e1316fff4ff5e3d81fc9003b",
-      "gpl_binary_sha256": "7a83c432805fbf3dd7683eeeb72024b64cf834762cfbbe694e38ba9d6f632f2e",
-      "gpl_binary": "samurai-rpg-1.0.7-fabric-1.21.1.jar"
+      "file": "samurai-rpg-1.0.8-fabric-1.21.1.jar",
+      "sha256": "0dd828df01557da5650bedd6c3199e938a5ce475a715f466ac32c0f177c0fd5b",
+      "classes": 139,
+      "skill_tree_1_7_0_sha256": "56215ad2aa591dffa0ddc02b7d46694394bc4103a82db89c6cdffab546590b7f",
+      "tests": {
+        "latest": {
+          "passed": true,
+          "skill_tree": "1.7.0",
+          "checks": [
+            "SAMURAI_TREE_CHECK class shared=28 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK weapon shared=15 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK class shared=0 merged=false fallback=true",
+            "SAMURAI_TREE_CHECK weapon shared=12 merged=false fallback=true",
+            "SAMURAI_TREE_CHECK class shared=28 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK weapon shared=15 merged=true fallback=false",
+            "SAMURAI_TREE_PASS"
+          ]
+        },
+        "classes": {
+          "passed": true,
+          "skill_tree": "1.7.0",
+          "checks": [
+            "SAMURAI_TREE_CHECK class shared=252 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK weapon shared=51 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK class shared=224 merged=false fallback=true",
+            "SAMURAI_TREE_CHECK weapon shared=48 merged=false fallback=true",
+            "SAMURAI_TREE_CHECK class shared=252 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK weapon shared=51 merged=true fallback=false",
+            "SAMURAI_TREE_PASS"
+          ]
+        },
+        "old": {
+          "passed": true,
+          "skill_tree": "1.6.1",
+          "checks": [
+            "SAMURAI_TREE_CHECK class shared=28 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK weapon shared=15 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK class shared=0 merged=false fallback=true",
+            "SAMURAI_TREE_CHECK weapon shared=12 merged=false fallback=true",
+            "SAMURAI_TREE_CHECK class shared=28 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK weapon shared=15 merged=true fallback=false",
+            "SAMURAI_TREE_PASS"
+          ]
+        },
+        "absent": {
+          "passed": true,
+          "skill_tree": null,
+          "checks": []
+        }
+      }
     },
     "forge-1.20.1": {
-      "build": "PASS",
-      "java_source_files": 91,
-      "identical_gameplay_classes": 150,
-      "changed_gameplay_classes": [],
-      "recompiled_byte_identical_classes": 150,
-      "recompiled_parameter_name_only_differences": [],
-      "changed_original_entries": [
-        "META-INF/mods.toml"
-      ],
-      "added_legal_entries": [
-        "META-INF/LICENSE",
-        "META-INF/NOTICE"
-      ],
-      "original_sha256": "479dd04c5b732a41672a055cc82a3f2beecf0b3b0ece52f5a0d21c4505882265",
-      "gpl_binary_sha256": "a575c3dcf9d7644118b814e5d01bd1fb3c84276e31d9a73fc93eafdb7f8088bc",
-      "gpl_binary": "samurai-rpg-1.0.7-forge-1.20.1.jar"
+      "file": "samurai-rpg-1.0.8-forge-1.20.1.jar",
+      "sha256": "1f27302a6cb457936bd907e582769375012d6bb089fe3af6b06261762addebf3",
+      "classes": 150,
+      "skill_tree_1_7_0_sha256": "de97865f0205447e326767c74d01c6de8da9e2e055ab78927cf1b95dd58fe4d1",
+      "tests": {
+        "latest": {
+          "passed": true,
+          "skill_tree": "1.7.0",
+          "checks": [
+            "SAMURAI_TREE_CHECK class shared=28 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK weapon shared=15 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK class shared=0 merged=false fallback=true",
+            "SAMURAI_TREE_CHECK weapon shared=12 merged=false fallback=true",
+            "SAMURAI_TREE_CHECK class shared=28 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK weapon shared=15 merged=true fallback=false",
+            "SAMURAI_TREE_PASS"
+          ]
+        },
+        "classes": {
+          "passed": true,
+          "skill_tree": "1.7.0",
+          "checks": [
+            "SAMURAI_TREE_CHECK class shared=252 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK weapon shared=51 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK class shared=224 merged=false fallback=true",
+            "SAMURAI_TREE_CHECK weapon shared=48 merged=false fallback=true",
+            "SAMURAI_TREE_CHECK class shared=252 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK weapon shared=51 merged=true fallback=false",
+            "SAMURAI_TREE_PASS"
+          ]
+        },
+        "old": {
+          "passed": true,
+          "skill_tree": "1.6.2",
+          "checks": [
+            "SAMURAI_TREE_CHECK class shared=28 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK weapon shared=15 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK class shared=0 merged=false fallback=true",
+            "SAMURAI_TREE_CHECK weapon shared=12 merged=false fallback=true",
+            "SAMURAI_TREE_CHECK class shared=28 merged=true fallback=false",
+            "SAMURAI_TREE_CHECK weapon shared=15 merged=true fallback=false",
+            "SAMURAI_TREE_PASS"
+          ]
+        },
+        "absent": {
+          "passed": true,
+          "skill_tree": null,
+          "checks": []
+        }
+      }
     }
-  },
-  "publication_contents": "Source, original Samurai resources, portable build files, GPL notices, wrapper tooling with retained license notices. No mod dependency JARs, Minecraft binaries, worlds, logs, observers, screenshots, or personal paths.",
-  "resolved_verification_issues": [
-    "Fabric initially lacked the offline Minecraft cache; seeded only the private verification cache.",
-    "Fabric ZIP filesystem writes were blocked in the sandbox; completed the offline build with the cache in the private workspace using an approved execution override.",
-    "Forge required an explicit installed Java17 toolchain path in this host's private verification invocation.",
-    "Forge MixinExtras required recursively extracting nested compile API JARs; fixed the portable dependency helper."
-  ],
-  "production_deployed": false,
-  "github_uploaded": false,
-  "total_identical_gameplay_classes": 424,
-  "total_original_java_source_files": 260
+  }
 }

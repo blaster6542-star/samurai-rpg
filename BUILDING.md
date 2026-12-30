@@ -1,4 +1,4 @@
-# Building Samurai 1.0.7
+# Building Samurai 1.0.8
 
 Install a JDK, not just a JRE. Set `JAVA_HOME` and ensure its `bin` directory is
 on `PATH`. Python scripts require Python 3.11 or newer and the standard library.
@@ -22,7 +22,7 @@ python scripts/build_neoforge.py --server-dir /path/to/neoforge-server --client-
 ```
 
 On Windows, use quoted Windows paths and `py -3` if that is your Python command.
-Output: `neoforge-1.21.1/build/samurai-rpg-1.0.7.jar`.
+Output: `neoforge-1.21.1/build/samurai-rpg-1.0.8.jar`.
 
 The dependency manifest records relative locations, root roles, and SHA-256
 hashes in classpath order. It includes both client/server loader artifacts and
@@ -58,7 +58,7 @@ cd fabric-1.21.1
 ```
 
 On Windows: `gradlew.bat build`.
-Output: `build/libs/samurai-rpg-1.0.7-fabric-1.21.1.jar`.
+Output: `build/libs/samurai-rpg-1.0.8-fabric-1.21.1.jar`.
 Optional integrations in a developer run: `./gradlew runClient -PintegrationMods`.
 Inspect `build.gradle` for the exact Modrinth version identifiers. Network access
 to Minecraft, Fabric, Modrinth, and Gradle repositories is needed on a fresh build.
@@ -84,24 +84,21 @@ cd forge-1.20.1
 ```
 
 On Windows: `gradlew.bat build -PpythonExecutable=python` (or a full Python path).
-Output: `build/libs/samurai-rpg-1.0.7-forge-1.20.1.jar`.
+Output: `build/libs/samurai-rpg-1.0.8-forge-1.20.1.jar`.
 
 The Forge build generates Mixin reference mappings and runs Forge's original
 Renamer 2.0.4 with the combined official-to-SRG and Mixin mappings. The portable
 Python helper locates that tool in the active Gradle cache and uses the active
 Java installation. This preserves the release's explicit remapping procedure.
 
-## Build outputs and scope
+## Release verification
 
-Generated binaries, caches, fetched mod dependencies, logs, and game directories
-are excluded from source archives and ignored by Git. Retain the source tag and
-dependency versions for every binary you distribute. The GPL notice changes mean
-the corrected binaries intentionally have new whole-file hashes; the original
-gameplay classes and game resources are compared separately in verification.
+All three builds use Skill Tree 1.7.0 for the compile API. The Fabric build
+uses Modrinth version `6uyFi0az`. The NeoForge and Forge manifests pin the
+artifacts from `VEDm1s5j` and `DA3AOaeI` respectively. Dependency JARs are
+excluded from this archive. The NeoForge upload uses the original
+build output name `samurai-rpg-1.0.8.jar`.
 
-On the verified Fabric rebuild, one anonymous constructor's parameter/debug names
-changed from `arg0`/`arg1` to `gson`/`directory` with the regenerated mapping cache.
-Its instructions were identical; normalizing only those two constant-pool strings
-reproduced the original class bytes. The other classes matched byte for byte.
-The prepared license-corrected binaries retain all original class bytes and apply
-only the metadata and legal-resource corrections.
+Run `python scripts/verify_source.py` from the extracted source root to check
+the release sources, metadata, and license files. See `VERIFICATION.json` for
+the dedicated server test matrix and the SHA-256 digest of each tested JAR.

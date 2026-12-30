@@ -556,8 +556,8 @@
   },
   {
     "root": "api",
-    "path": "skill_tree-neoforge-1.6.1+1.21.1.jar",
-    "sha256": "059150f9dfd3b97ddbf00eab2774abb260c5276e4932d4fb61be2dc77baa6cae"
+    "path": "skill_tree-neoforge-1.7.0+1.21.1.jar",
+    "sha256": "55a5f89afc6be37763dd428b02addb7fa664577932ec064f989200b8a580e897"
   },
   {
     "root": "api",

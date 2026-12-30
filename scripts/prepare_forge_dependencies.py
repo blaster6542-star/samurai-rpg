@@ -17,7 +17,7 @@ def sha(data):
 
 
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Samurai-RPG-source-build/1.0.7"})
+    req = urllib.request.Request(url, headers={"User-Agent": "Samurai-RPG-source-build/1.0.8"})
     with urllib.request.urlopen(req, timeout=60) as response:
         return response.read()
 

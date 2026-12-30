@@ -1,15 +1,11 @@
 {
-  "version": "1.0.7",
+  "version": "1.0.8",
   "license": "GPL-3.0-only",
   "author": "ChocopieK",
   "modules": {
     "neoforge-1.21.1": {
-      "original_release": "samurai-rpg-1.0.7.jar",
-      "original_sha256": "1b9c0a96879b9c0e98a88d4129dfb0064545bab2d843d43b9ce4815cb78f4f01",
       "java_files": 81,
-      "original_resource_differences": [],
       "license_metadata": "neoforge-1.21.1/src/main/resources/META-INF/neoforge.mods.toml",
-      "original_metadata_sha256": "bfb74958b0c93c060f420adaeb53917a8fad39a0dcee5c0dd3d43a349b23c3cd",
       "java_sha256": {
         "src/main/java/server/samurai/ArmorData.java": "98b59f95d42a40a555a84ce8b6f5bed66b90e9ab0143cbf18e353be98500013d",
         "src/main/java/server/samurai/AttributeRevision.java": "8e42d725af40dd4dcea880efe51e363e3923b9504469efa54941c46d3a6b567a",
@@ -93,7 +89,9 @@
         "src/main/java/server/samurai/WeaponData.java": "725d8ead51e8a0d49ed320377301445e89e77c97b4d029ac84d91d2a0a41682b",
         "src/main/java/server/samurai/WeaponPassives.java": "5702401abff6abd1b0cd489edc78ccd44252807c9d930e9c05431d8bd3335382"
       },
-      "original_source_sha256": {
+      "release": "samurai-rpg-1.0.8.jar",
+      "sha256": "2e19e1d8896532cc7285e0a747feeb10bb0523d5da9fcb19cf5e3cd3a76373ad",
+      "source_sha256": {
         "src/main/java/server/samurai/ArmorData.java": "98b59f95d42a40a555a84ce8b6f5bed66b90e9ab0143cbf18e353be98500013d",
         "src/main/java/server/samurai/AttributeRevision.java": "8e42d725af40dd4dcea880efe51e363e3923b9504469efa54941c46d3a6b567a",
         "src/main/java/server/samurai/Bloom.java": "27c5b53ae33afbd997737a8bbcfe6ba11608770dda7aeaac8909dd3c1ecfafae",
@@ -548,7 +546,9 @@
         "src/main/resources/data/samurai_rpg/weapon_attributes/sakura_katana.json": "d818808813177f17a51c9e8d2f46c283ba04a71237bde33846ea0a164f437188",
         "src/main/resources/data/spell_engine/tags/spell/treasure.json": "6cfe360c684d820b0daddd8431a1edd69934795482a424fd4eabccc93d5c602d",
         "src/main/resources/icon.png": "51c93d9d482b03f3678da4a0f2dc018567d3eee82ced00b30e1471ccbc7d5bcb",
-        "src/main/resources/META-INF/neoforge.mods.toml": "bfb74958b0c93c060f420adaeb53917a8fad39a0dcee5c0dd3d43a349b23c3cd",
+        "src/main/resources/META-INF/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "src/main/resources/META-INF/neoforge.mods.toml": "21bd06199b7b40cde487995d1df53c0a16975cc122926ac0ab8366afe1c33c05",
+        "src/main/resources/META-INF/NOTICE": "3df65bab16a32f588ec14dbca1e921abfa4514534f00a17aad9ecae1461c99ea",
         "src/main/resources/samurai.mixins.json": "a9d402ea1a1b22814cc54edbfd3b607e0e3d092ce2316a50926b83781c1621bc",
         "src/main/resources/skill_tree_fallback/data/samurai_rpg/puffish_skills/categories/samurai_class/category.json": "0905a5b2a436914daef23ed260bb567fcf12bc85f2b046486c73f470855dd3ea",
         "src/main/resources/skill_tree_fallback/data/samurai_rpg/puffish_skills/categories/samurai_class/connections.json": "1cf9c6783159dabc8ba8ff0b124d3f8b167b624ee756073bc3795291c1a348d8",
@@ -565,12 +565,8 @@
       }
     },
     "fabric-1.21.1": {
-      "original_release": "samurai-rpg-1.0.7-fabric-1.21.1.jar",
-      "original_sha256": "14668f29e6015a628340f515ae8cd8f1147afa46e1316fff4ff5e3d81fc9003b",
       "java_files": 88,
-      "original_resource_differences": [],
       "license_metadata": "fabric-1.21.1/src/main/resources/fabric.mod.json",
-      "original_metadata_sha256": "3399f0341c2d967b22d45bc81f850728ab640d72104452044ead1a8437980b06",
       "java_sha256": {
         "src/main/java/server/samurai/ArmorData.java": "9a2fa716dd23a57561bee649ef52b5d182a0344fc0f8da722548503605e4e7ca",
         "src/main/java/server/samurai/AttributeRevision.java": "8e42d725af40dd4dcea880efe51e363e3923b9504469efa54941c46d3a6b567a",
@@ -661,7 +657,9 @@
         "src/main/java/server/samurai/WeaponData.java": "982ce6c7e30e8738850ce98f60fa083265fb8763ec921eab98d1900e2f1f625b",
         "src/main/java/server/samurai/WeaponPassives.java": "ad0b69b4403b4d1df574db0f0875cc0e35c9ffe56789382eb0119da60c06d6cf"
       },
-      "original_source_sha256": {
+      "release": "samurai-rpg-1.0.8-fabric-1.21.1.jar",
+      "sha256": "0dd828df01557da5650bedd6c3199e938a5ce475a715f466ac32c0f177c0fd5b",
+      "source_sha256": {
         "src/main/java/server/samurai/ArmorData.java": "9a2fa716dd23a57561bee649ef52b5d182a0344fc0f8da722548503605e4e7ca",
         "src/main/java/server/samurai/AttributeRevision.java": "8e42d725af40dd4dcea880efe51e363e3923b9504469efa54941c46d3a6b567a",
         "src/main/java/server/samurai/Bloom.java": "27c5b53ae33afbd997737a8bbcfe6ba11608770dda7aeaac8909dd3c1ecfafae",
@@ -1122,8 +1120,10 @@
         "src/main/resources/data/samurai_rpg/weapon_attributes/practice_katana.json": "f993800373276986669c4d68d41b5fbf45bd7b70b35d97cc25751cb191ae7952",
         "src/main/resources/data/samurai_rpg/weapon_attributes/sakura_katana.json": "d818808813177f17a51c9e8d2f46c283ba04a71237bde33846ea0a164f437188",
         "src/main/resources/data/spell_engine/tags/spell/treasure.json": "6cfe360c684d820b0daddd8431a1edd69934795482a424fd4eabccc93d5c602d",
-        "src/main/resources/fabric.mod.json": "3399f0341c2d967b22d45bc81f850728ab640d72104452044ead1a8437980b06",
+        "src/main/resources/fabric.mod.json": "f33efd11a6e6f7ca6331fa5fdb9c2bd711aca0315de7208b320f26681d1fdd2c",
         "src/main/resources/icon.png": "51c93d9d482b03f3678da4a0f2dc018567d3eee82ced00b30e1471ccbc7d5bcb",
+        "src/main/resources/META-INF/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "src/main/resources/META-INF/NOTICE": "3df65bab16a32f588ec14dbca1e921abfa4514534f00a17aad9ecae1461c99ea",
         "src/main/resources/resourcepacks/skill_tree_fallback/data/samurai_rpg/puffish_skills/categories/samurai_class/category.json": "0905a5b2a436914daef23ed260bb567fcf12bc85f2b046486c73f470855dd3ea",
         "src/main/resources/resourcepacks/skill_tree_fallback/data/samurai_rpg/puffish_skills/categories/samurai_class/connections.json": "1cf9c6783159dabc8ba8ff0b124d3f8b167b624ee756073bc3795291c1a348d8",
         "src/main/resources/resourcepacks/skill_tree_fallback/data/samurai_rpg/puffish_skills/categories/samurai_class/definitions.json": "9e55c4fb53c8e30eae4a18d3ad425bad27e326de3c2b6c43765e6f464154aaf4",
@@ -1140,12 +1140,8 @@
       }
     },
     "forge-1.20.1": {
-      "original_release": "samurai-rpg-1.0.7-forge-1.20.1.jar",
-      "original_sha256": "479dd04c5b732a41672a055cc82a3f2beecf0b3b0ece52f5a0d21c4505882265",
       "java_files": 91,
-      "original_resource_differences": [],
       "license_metadata": "forge-1.20.1/src/main/resources/META-INF/mods.toml",
-      "original_metadata_sha256": "1d14c6b314e4fb7be3fd377e9c4aaad49345375f00306256ae221265ec62355c",
       "java_sha256": {
         "src/main/java/server/samurai/ArmorData.java": "2a8cd182afcf05c875df4b943a3c09d3608108ab49efad3dccaa6b759237cf24",
         "src/main/java/server/samurai/AttributeRevision.java": "e2ba1d0604a1d51a35a321fd4f221abd174cc461c7dc16cda228cd980c6d2290",
@@ -1239,7 +1235,9 @@
         "src/main/java/server/samurai/WeaponData.java": "40aec352e61f5d7ddb29b357ab5dbbe1fe67135d6e21061f1cdc81ba16acb9aa",
         "src/main/java/server/samurai/WeaponPassives.java": "a7124e95f0f9c5a436e1a889571ab27bff19bcab6b37e79c49658875275cea84"
       },
-      "original_source_sha256": {
+      "release": "samurai-rpg-1.0.8-forge-1.20.1.jar",
+      "sha256": "1f27302a6cb457936bd907e582769375012d6bb089fe3af6b06261762addebf3",
+      "source_sha256": {
         "src/main/java/server/samurai/ArmorData.java": "2a8cd182afcf05c875df4b943a3c09d3608108ab49efad3dccaa6b759237cf24",
         "src/main/java/server/samurai/AttributeRevision.java": "e2ba1d0604a1d51a35a321fd4f221abd174cc461c7dc16cda228cd980c6d2290",
         "src/main/java/server/samurai/Bloom.java": "910cdfdbdbbd668d3c92447a6e7cb37a9a2225aaed0cda7031fe684286fca60c",
@@ -1707,7 +1705,9 @@
         "src/main/resources/data/samurai_rpg/weapon_attributes/sakura_katana.json": "d818808813177f17a51c9e8d2f46c283ba04a71237bde33846ea0a164f437188",
         "src/main/resources/data/spell_engine/tags/spell/treasure.json": "6cfe360c684d820b0daddd8431a1edd69934795482a424fd4eabccc93d5c602d",
         "src/main/resources/icon.png": "51c93d9d482b03f3678da4a0f2dc018567d3eee82ced00b30e1471ccbc7d5bcb",
-        "src/main/resources/META-INF/mods.toml": "1d14c6b314e4fb7be3fd377e9c4aaad49345375f00306256ae221265ec62355c",
+        "src/main/resources/META-INF/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "src/main/resources/META-INF/mods.toml": "ed22f8507657be0b134591afd43c258027cb1b3bac5eaa3ba8be2f8859c6b0c2",
+        "src/main/resources/META-INF/NOTICE": "3df65bab16a32f588ec14dbca1e921abfa4514534f00a17aad9ecae1461c99ea",
         "src/main/resources/pack.mcmeta": "64d8c4f0bb3bfe3b2f79eb1a72c4992eb1a3598032711fab94e712c2a1351708",
         "src/main/resources/samurai.mixins.json": "b638b1b409f31af51d0dbf76bd50f7425eb22a41acc95154a5d4fa9795840407",
         "src/main/resources/skill_tree_fallback/data/samurai_rpg/puffish_skills/categories/samurai_class/category.json": "0905a5b2a436914daef23ed260bb567fcf12bc85f2b046486c73f470855dd3ea",
@@ -1725,6 +1725,6 @@
       }
     }
   },
-  "source_changes": "Only license metadata and added legal/build/publication files. Java and original game resources retained.",
-  "scope": "Local release artifacts. Uploaded artifacts were not downloaded for byte verification."
+  "source_changes": "Skill Tree compatibility ranges, API pins, release metadata, notices, documentation and verification. Java and gameplay data unchanged from 1.0.7.",
+  "scope": "Locally compiled and tested upload files."
 }

@@ -22,6 +22,10 @@ def main():
         actual = {p.relative_to(base).as_posix() for p in (base / "src/main/java").rglob("*.java")}
         if actual != set(info["java_sha256"]):
             raise RuntimeError("Java file set changed: " + module)
+        sources = {p.relative_to(base).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
+                   for p in (base / "src").rglob("*") if p.is_file()}
+        if sources != info["source_sha256"]:
+            raise RuntimeError("Release source or resources changed: " + module)
         meta = (ROOT / info["license_metadata"]).read_text("utf-8")
         if not re.search(r'license["\s]*[:=]\s*"GPL-3.0-only"', meta):
             raise RuntimeError("Incorrect license metadata: " + module)

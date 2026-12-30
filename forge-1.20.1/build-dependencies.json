@@ -61,9 +61,9 @@
   },
   {
     "folder": "libs",
-    "file": "skill_tree-forge-1.6.2+1.20.1-1.jar",
-    "sha256": "654de933b69500ce0d72c83a7a5898c880bc018213dc287f81eef8d78b12c35f",
-    "sha512": "cfc06a7a1278bd3758491419905b282dd4738569cd0b4080b33a6326f3682495a1763994601700df62485dec1dc951de78836e86b1fd6445c19aecd578f7f81d"
+    "file": "skill_tree-forge-1.7.0+1.20.1-1.jar",
+    "sha256": "de97865f0205447e326767c74d01c6de8da9e2e055ab78927cf1b95dd58fe4d1",
+    "sha512": "339deccf747cf402f6a12aa5ca39a0e21ff327567b6edbb870e889af236f7d3a83477f6263c7295d354f2108dae93933de348b5975c10cec00bbc703c13c82df"
   },
   {
     "folder": "libs",

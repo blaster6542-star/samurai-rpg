@@ -72,7 +72,7 @@ def main():
     entries = {p.relative_to(classes).as_posix(): p.read_bytes() for p in classes.rglob("*.class")}
     resources = MODULE / "src/main/resources"
     entries.update({p.relative_to(resources).as_posix(): p.read_bytes() for p in resources.rglob("*") if p.is_file()})
-    jar = args.output_dir / "samurai-rpg-1.0.7.jar"
+    jar = args.output_dir / "samurai-rpg-1.0.8.jar"
     with zipfile.ZipFile(jar, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for name, data in sorted(entries.items()):
             info = zipfile.ZipInfo(name, (2026, 1, 1, 0, 0, 0))

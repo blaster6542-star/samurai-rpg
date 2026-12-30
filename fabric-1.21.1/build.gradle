@@ -3,7 +3,7 @@ plugins {
 }
 
 group = 'server.samurai'
-version = '1.0.7'
+version = '1.0.8'
 
 base {
     archivesName = 'samurai-rpg'
@@ -29,7 +29,7 @@ dependencies {
     modRuntimeOnly 'maven.modrinth:trinkets:JagCscwi'
     modRuntimeOnly 'maven.modrinth:cloth-config:HpMb5wGb'
     modCompileOnly 'maven.modrinth:better-combat:JJQpBecL'
-    modCompileOnly 'maven.modrinth:skill-tree:DW1WcXvI'
+    modCompileOnly 'maven.modrinth:skill-tree:6uyFi0az'
     modCompileOnly 'maven.modrinth:hqQqvaa4:ppOVyisF'
     modCompileOnly 'maven.modrinth:combat-roll:UkTSsgGt'
     modCompileOnly 'maven.modrinth:entity-model-features:bkfKyHa9'
@@ -42,7 +42,7 @@ dependencies {
         modRuntimeOnly 'maven.modrinth:armory-rpg-series:Dn09X5Dm'
         modRuntimeOnly 'maven.modrinth:arsenal-rpg-series:uUEYqOXk'
         modRuntimeOnly 'maven.modrinth:shield-api:rdcTHSZH'
-        modRuntimeOnly 'maven.modrinth:skill-tree:DW1WcXvI'
+        modRuntimeOnly 'maven.modrinth:skill-tree:6uyFi0az'
         modRuntimeOnly 'maven.modrinth:hqQqvaa4:ppOVyisF'
         modRuntimeOnly 'maven.modrinth:ranged-weapon-api:D23XVjUe'
         modRuntimeOnly 'maven.modrinth:combat-roll:UkTSsgGt'
